@@ -1,0 +1,19 @@
+# Data and generated outputs (too large / licensed: never commit raw data)
+data/raw/*
+!data/raw/README.md
+data/processed/
+results/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
